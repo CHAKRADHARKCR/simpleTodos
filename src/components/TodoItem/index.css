@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.conta {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+  font-family: 'Roboto';
+}
+
+.mp {
+  color: #000000;
+  font-size: 20px;
+  margin-right: 20px;
+}
+
+.btn {
+  color: #ff0b37;
+  border: 1px solid #ff0b37;
+  border-radius: 15px;
+  background-color: transparent;
+  padding: 15px 20px 15px 20px;
+  font-size: 15px;
+  font-family: "Roboto"
+}
